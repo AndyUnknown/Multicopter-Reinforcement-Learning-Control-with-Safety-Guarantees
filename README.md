@@ -68,7 +68,7 @@ To test the original PID fallback behavior explicitly:
 python -m src.testing.main --backup pid --task zero --no-collision --duration 40
 ```
 
-The default safety set `c_star` is a placeholder, collision avoidance is disabled by default, and online `q_phi` updates are disabled by default. See [src/testing/README.md](src/testing/README.md) and [src/testing/REPORT.md](src/testing/REPORT.md) before using the controller on hardware.
+The default safety set `c_star` is a placeholder, collision avoidance is disabled by default, and online `q_phi` updates are disabled by default. 
 
 
 
